@@ -1,0 +1,20 @@
+{
+  "name": "lightway",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Optical network planner and fibre-cut restoration simulator, in the browser.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3",
+    "vite": "5.4.11",
+    "vitest": "2.1.8"
+  },
+  "license": "MIT"
+}

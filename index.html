@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lightway</title>
+<meta name="description" content="Optical network planner and fibre-cut restoration simulator. Unofficial portfolio project.">
+<link rel="stylesheet" href="./src/ui/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+      <rect x="1" y="1" width="28" height="28" rx="8" fill="#10192a" stroke="#2c4166"/>
+      <path d="M5 20 C10 8, 20 8, 25 20" fill="none" stroke="#ff5ab4" stroke-width="2"/>
+      <path d="M5 20 C10 12, 20 12, 25 20" fill="none" stroke="#ffd166" stroke-width="2"/>
+      <path d="M5 20 C10 16, 20 16, 25 20" fill="none" stroke="#3ddbd9" stroke-width="2"/>
+    </svg>
+    <div><b>Lightway</b><span>Optical network planner · fibre-cut restoration</span></div>
+  </div>
+  <div class="chips" id="chips"></div>
+</header>
+<main>
+  <section class="panel map-panel">
+    <div class="panel-head"><h2>Network</h2><span class="hint">Click a fibre to inspect or cut it. Click a city pair in the list to trace a service.</span></div>
+    <svg id="map" viewBox="0 0 1000 640" role="img" aria-label="Fibre network map"></svg>
+    <div class="legend">
+      <span><i style="background:#3ddbd9"></i>low use</span><span><i style="background:#ffd166"></i>busy</span><span><i style="background:#ff5a5f"></i>nearly full</span>
+      <span><i class="dash" style="border-color:#ff5a5f"></i>cut</span><span><i style="background:#ff5ab4"></i>selected service</span><span><i class="dash" style="border-color:#b388ff"></i>restored route</span>
+    </div>
+  </section>
+
+  <section class="panel side">
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="fibre" class="on">Fibre</button>
+      <button role="tab" data-tab="restore">Restoration</button>
+      <button role="tab" data-tab="survive">Survivability</button>
+      <button role="tab" data-tab="services">Services</button>
+    </div>
+    <div class="tab" id="tab-fibre"></div>
+    <div class="tab" id="tab-restore" hidden></div>
+    <div class="tab" id="tab-survive" hidden></div>
+    <div class="tab" id="tab-services" hidden></div>
+  </section>
+
+  <section class="panel wide">
+    <div class="panel-head"><h2>Spectrum</h2><span class="hint">Every fibre, 384 slots of 12.5 GHz across the C band. Each colour block is one wavelength.</span></div>
+    <canvas id="spectrum" height="300" aria-label="Spectrum use on every fibre"></canvas>
+    <div class="spec-tip" id="spec-tip"></div>
+  </section>
+</main>
+<footer>Lightway is an unofficial portfolio project by Dhyey Bhikadiya. Not affiliated with any vendor or operator. Cities are real; fibre routes, lengths, traffic and optical reach are illustrative.</footer>
+<script type="module" src="./src/ui/main.ts"></script>
+</body>
+</html>
