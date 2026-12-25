@@ -8,7 +8,7 @@ Then ask the planner which single new fibre would make the network most resilien
 > Unofficial portfolio project by Dhyey Bhikadiya. Not affiliated with any vendor or network operator.
 > Cities are real. Fibre routes, lengths, traffic and optical reach are illustrative.
 
-**Live demo:** `https://<your-github-user>.github.io/lightway/` (published by the included GitHub Actions workflow)
+**Live demo:** https://dhyeybhikadiya0002.github.io/lightway/
 
 ![Lightway after cutting the Toronto–Hamilton fibre](docs/screenshot.png)
 
